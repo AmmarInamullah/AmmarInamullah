@@ -1,16 +1,69 @@
-## Hi there 👋
+# Hi, I'm Ammar 👋
 
-<!--
-**AmmarInamullah/AmmarInamullah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student passionate about **Backend Development, APIs, Web Development, and AI-powered applications**.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🎓 Computer Science Student
+* 💻 Interested in Backend and Full-Stack Development
+* 🐍 Building projects with Python, Django, and Flask
+* 🤖 Exploring AI and API integrations
+* 🌱 Currently improving my skills in software development and backend engineering
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+Python • JavaScript • TypeScript • SQL • HTML • CSS
+
+**Frameworks & Tools**
+
+Django • Flask • Git • GitHub • REST APIs • MongoDB • Bootstrap
+
+## ⭐ Featured Projects
+
+### 🎓 Student Management System
+
+A role-based student management platform built with Django.
+
+**Features:**
+
+* Student, Teacher, and Admin dashboards
+* Attendance management
+* Grades and GPA calculation
+* Assignment management
+* Reports and data visualization
+
+👉 [View Project](https://github.com/AmmarInamullah/student-management-system)
+
+### 🤖 AI Text Summarizer
+
+An AI-powered web application that summarizes text using AI models.
+
+**Built with:**
+Python • Flask • Hugging Face • MongoDB
+
+👉 [View Project](https://github.com/AmmarInamullah/ai-summarizer)
+
+### 🌐 Intelligent Sensing Lab
+
+A responsive web application featuring dynamic content, form validation, and interactive components.
+
+👉 [View Project](https://github.com/AmmarInamullah/intelligent-sensing-lab)
+
+## 🌱 Currently Learning
+
+* Backend Engineering
+* REST API Development
+* Database Design
+* Software Architecture
+* Building scalable web applications
+
+## 📫 Connect With Me
+
+* GitHub: [AmmarInamullah](https://github.com/AmmarInamullah)
+* LinkedIn: Add your LinkedIn link here
+
+---
+
+⭐ Feel free to explore my repositories and connect with me!
