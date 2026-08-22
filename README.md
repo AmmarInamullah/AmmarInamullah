@@ -62,7 +62,7 @@ A responsive web application featuring dynamic content, form validation, and int
 ## 📫 Connect With Me
 
 * GitHub: [AmmarInamullah](https://github.com/AmmarInamullah)
-* LinkedIn: Add your LinkedIn link here
+* LinkedIn: https://www.linkedin.com/in/ammar-inamullah/
 
 ---
 
