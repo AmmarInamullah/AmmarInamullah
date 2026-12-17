@@ -1,69 +1,35 @@
-# Hi, I'm Ammar 👋
+## Hi, I'm Ammar Inamullah
 
-I'm a Computer Science student passionate about **Backend Development, APIs, Web Development, and AI-powered applications**.
+**Computer Science undergraduate at City University of Hong Kong · Software engineering: full-stack & applied AI**
 
-## 🚀 About Me
+I'm a Year 2 BS Computer Science student (Dean's List, Semester B 2025/26; Full-Tuition Entrance Scholarship). I like building software that holds up in real use: clear APIs, tested code and honest documentation.
 
-* 🎓 Computer Science Student
-* 💻 Interested in Backend and Full-Stack Development
-* 🐍 Building projects with Python, Django, and Flask
-* 🤖 Exploring AI and API integrations
-* 🌱 Currently improving my skills in software development and backend engineering
+**Open to Summer 2027 software engineering internships.**
 
-## 🛠️ Tech Stack
+### Experience
 
-**Languages**
+- **Research Mentee**, CityU Research Mentoring Scheme (Oct 2026 – present), supervised by Prof. Antoni B. Chan. Working on coherent audio description for films with vision-language models.
+- **AI & IoT Solution Development Trainee**, Tech For Living Limited, Hong Kong (summer 2026). Built ML data pipelines from IoT sensor data and worked on components of an AI-powered accounting system.
+- **UI/UX Game Developer**, Prof. Chopra's lab, CityU (May – Jul 2026). Built the React interface and game mechanics for BESSE, a carbon-auditing education game.
 
-Python • JavaScript • TypeScript • SQL • HTML • CSS
+### Projects
 
-**Frameworks & Tools**
+| Project | What it shows | Tech |
+| --- | --- | --- |
+| **CityU Environmental Digital Twin** *(in development, repository not public yet)* | A 10×10 city grid simulated each tick by physics-based environmental models (microclimate, wind, solar, energy, air quality), with uncertainty and validation, shown as an interactive 3D city | Python, FastAPI, SQLite, Three.js, pytest |
+| [**Student Management System**](https://github.com/AmmarInamullah/student-management-system) | Role-based web app for students, teachers and management, with access control, input validation, 46 tests and CI | Python, Django, SQLite, Bootstrap, GitHub Actions |
+| [**AI Summarizer**](https://github.com/AmmarInamullah/ai-summarizer) | Flask API around a Hugging Face model, with private per-browser history, rate limiting, clear error handling and 34 tests using mocked services | Python, Flask, Hugging Face, MongoDB, pytest |
+| [**Intelligent Sensing Lab**](https://github.com/AmmarInamullah/intelligent-sensing-lab) | Multi-page responsive website (CS2204 coursework) | HTML, CSS, JavaScript |
 
-Django • Flask • Git • GitHub • REST APIs • MongoDB • Bootstrap
+### Skills (used in the projects above)
 
-## ⭐ Featured Projects
+- **Languages:** Python, JavaScript, HTML, CSS, SQL, C++ (coursework)
+- **Backend:** Django, Flask, FastAPI, REST APIs
+- **Frontend:** HTML/CSS, vanilla JavaScript, Bootstrap, Three.js, React (BESSE)
+- **Data and AI:** MongoDB, SQLite, Hugging Face Inference API
+- **Engineering practice:** Git, pytest, Django tests, GitHub Actions, Ruff
 
-### 🎓 Student Management System
+### Contact
 
-A role-based student management platform built with Django.
-
-**Features:**
-
-* Student, Teacher, and Admin dashboards
-* Attendance management
-* Grades and GPA calculation
-* Assignment management
-* Reports and data visualization
-
-👉 [View Project](https://github.com/AmmarInamullah/student-management-system)
-
-### 🤖 AI Text Summarizer
-
-An AI-powered web application that summarizes text using AI models.
-
-**Built with:**
-Python • Flask • Hugging Face • MongoDB
-
-👉 [View Project](https://github.com/AmmarInamullah/ai-summarizer)
-
-### 🌐 Intelligent Sensing Lab
-
-A responsive web application featuring dynamic content, form validation, and interactive components.
-
-👉 [View Project](https://github.com/AmmarInamullah/intelligent-sensing-lab)
-
-## 🌱 Currently Learning
-
-* Backend Engineering
-* REST API Development
-* Database Design
-* Software Architecture
-* Building scalable web applications
-
-## 📫 Connect With Me
-
-* GitHub: [AmmarInamullah](https://github.com/AmmarInamullah)
-* LinkedIn: https://www.linkedin.com/in/ammar-inamullah/
-
----
-
-⭐ Feel free to explore my repositories and connect with me!
+- Email: ainamulla2-c@my.cityu.edu.hk
+- LinkedIn: [linkedin.com/in/ammarinamullah](https://www.linkedin.com/in/ammarinamullah)
